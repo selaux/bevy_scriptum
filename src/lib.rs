@@ -241,8 +241,8 @@ mod systems;
 pub mod runtimes;
 
 pub use crate::components::Script;
+pub use crate::promise::Promise;
 use assets::GetExtensions;
-use promise::Promise;
 
 use std::{
     any::TypeId,
